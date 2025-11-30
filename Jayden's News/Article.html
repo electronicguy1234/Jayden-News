@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jayden Times</title>
+    <link rel="stylesheet" href="Stylesheet/Styling.css">
+</head>
+
+<body><center>
+    <embed id="pdf" src="PrintsPDF/Print.pdf#toolbar=0" width="840" height="1123">
+    <br>
+    <div class="cntrlbox">
+        <h1 align="center" style="margin:0;">Menu Bar</h1>
+    <button id="printBtn" class="btn">Print PDF</button>
+    <button class="btn" onclick="history.back()">Back</button>
+    <a href="default.html"><button class="btn">Home</button></a>
+    <a href="Print.pdf" download><button class="btn">Download(pdf)</button></a>
+    </div>
+    </center>
+    <script>
+        document.getElementById('printBtn').addEventListener('click', function () {
+            window.open('Print.pdf').print();
+        });
+    </script>
+
+
+</body>
+
+</html>

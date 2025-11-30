@@ -1,0 +1,87 @@
+hr {
+    border: none;
+    border-top: 2px solid black;
+    border-bottom: 2px solid lightgrey;
+    height: 0;
+    margin: 1em 0;
+}
+body{
+      font-family: "Comic Sans MS", "Comic Sans", cursive, sans-serif;
+      background-color:skyblue;
+}
+.article-link::after {
+    content: url('Icon.png');
+    margin-left: 5px;
+    vertical-align: middle;
+}
+.btn {
+  font-family: 'Tahoma', 'Arial', sans-serif;
+  font-size: 11px;
+  padding: 3px 12px;
+  color: black;
+  background-color: #C0C0C0;
+  border-top: 1px solid white;
+  border-left: 1px solid white;
+  border-bottom: 1px solid #808080;
+  border-right: 1px solid #808080;
+  cursor: pointer;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  box-sizing: border-box;
+}
+
+.btn:active {
+  background-color: #A0A0A0;
+  border-top: 1px solid #808080;
+  border-left: 1px solid #808080;
+  border-bottom: 1px solid white;
+  border-right: 1px solid white;
+  transform: translate(1px, 1px);
+}
+
+.btn:hover {
+  background-color: #D0D0D0;
+}
+.cntrlbox{
+    border-style:groove;
+    border-width:5px;
+    width:286px;
+}
+.platform {
+  width: 350px;
+  height: 350px;
+  background: #C0C0C0;
+  padding: 12px;
+
+  /* Outer raised border */
+  border-top: 3px solid #FFFFFF;
+  border-left: 3px solid #FFFFFF;
+  border-right: 3px solid #000000;
+  border-bottom: 3px solid #000000;
+
+  box-sizing: border-box;
+  overflow: auto; /* in case text overflows */
+}
+
+/* Engraved text inside, auto-width */
+.platform h1,
+.platform h2,
+.platform h3,
+.platform h4,
+.platform h5,
+.platform h6,
+.platform p {
+  background: #C0C0C0;
+  padding: 6px 10px;
+  margin: 10px 0;
+  display: inline-block; /* shrink to text width */
+
+  /* Engraved border */
+  border-top: 3px solid #000000;
+  border-left: 3px solid #000000;
+  border-right: 3px solid #FFFFFF;
+  border-bottom: 3px solid #FFFFFF;
+
+  box-sizing: border-box;
+}

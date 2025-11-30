@@ -1,0 +1,18 @@
+header {
+    margin-top: 20px;
+    display: block;
+    text-align: center;
+    font-size: 25px;
+}
+
+header,
+text {
+    display: block;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+}
+link {
+    display: inline-block;   /* makes it behave like text or block */
+    color: blue;             /* link color */
+    text-decoration: underline; /* underlined like a hyperlink */
+    cursor: pointer;         /* shows pointer on hover */
+}

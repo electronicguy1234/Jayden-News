@@ -1,0 +1,21 @@
+Name {
+    display: block;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    text-align: center;
+    font-size: 50px;
+}
+
+Sname {
+    display: block;
+    font-family: "Comic Sans MS", "Comic Sans", cursive;
+    text-align: center;
+    font-size: 33px;
+}
+.spcr{
+    height:500px;
+    width:960px;
+}
+.spcr1{
+    height:200px;
+    width:960px;
+}
